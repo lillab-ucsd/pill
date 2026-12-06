@@ -1,0 +1,13 @@
+point,point_index,presentation_order,stimulus_x,stimulus_y,validation_step,Mean_accuracy_degrees_left,Mean_accuracy_degrees_right,Mean_accuracy_pixels_left,Mean_accuracy_pixels_right,passed
+Point 1,1,1,192.0,972.0,pre_validation_1,,,,,False
+Point 2,2,2,192.0,108.0,pre_validation_1,,,,,False
+Point 3,3,3,960.0,540.0,pre_validation_1,1.6766,0.4396,66.6377,17.4722,False
+Point 4,4,4,1728.0,972.0,pre_validation_1,,,,,False
+Point 5,5,5,1728.0,108.0,pre_validation_1,3.2496,3.9007,129.1577,155.0362,False
+mean,,,,,pre_validation_1,2.4631,2.1701,97.8977,86.2522,False
+Point 1,1,1,192.0,972.0,pre_validation_2,46.5854,49.3335,1851.5708,1960.796,True
+Point 2,2,2,192.0,108.0,pre_validation_2,4.9433,0.415,196.4751,16.4945,True
+Point 3,3,3,960.0,540.0,pre_validation_2,1.5783,1.3251,62.7307,52.6671,True
+Point 4,4,4,1728.0,972.0,pre_validation_2,,,,,True
+Point 5,5,5,1728.0,108.0,pre_validation_2,4.7142,1.4103,187.3693,56.0534,True
+mean,,,,,pre_validation_2,14.4553,13.121,574.5365,521.5037,True
